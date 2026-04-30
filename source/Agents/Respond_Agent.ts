@@ -1,5 +1,5 @@
-import { LongcatCore } from "./test.js"; // افترضت ده اسم ملفك
-import { retrieveContext } from "./retriever.js";
+import { LongcatCore } from "../AIcore&Integrations/Longcat-core.js"; // افترضت ده اسم ملفك
+import { retrieveContext } from "../rag-services/retriever.js";
 
 export class PdfAgent extends LongcatCore {
   constructor(model: string = "LongCat-Flash-Chat") {

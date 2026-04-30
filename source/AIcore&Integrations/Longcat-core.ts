@@ -34,7 +34,7 @@ export class LongcatCore {
         Authorization: `Bearer ${LONGCAT_API_KEY}`,
         "Content-Type": "application/json",
       },
-      timeout: 40000,
+      timeout: 30000,
     });
   }
 

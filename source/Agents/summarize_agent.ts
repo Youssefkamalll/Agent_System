@@ -1,6 +1,6 @@
 import fs from "fs";
 import "dotenv/config";
-import { LongcatCore } from "./test.js";
+import { LongcatCore } from "../AIcore&Integrations/Longcat-core.js";
 import axios from "axios";
 import * as pdfjsLib from "pdfjs-dist/legacy/build/pdf.mjs";
 

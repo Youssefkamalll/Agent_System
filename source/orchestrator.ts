@@ -1,5 +1,5 @@
-import { PdfAgent } from "./Respond_Agent.js";
-import { webSearch } from "./searchtool.js";
+import { PdfAgent } from "./Agents/Respond_Agent.js";
+import { webSearch } from "../searchtool.js";
 
 export class Orchestrator extends PdfAgent {
   constructor(model: string = "LongCat-Flash-Chat") {

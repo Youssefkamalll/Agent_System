@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // هنشيل أي إشارة للـ env هنا عشان نرضي Prisma 7
+}
+
+model ChatMessage {
+  id        Int      @id @default(autoincrement())
+  userId    String
+  role      String
+  content   String
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
